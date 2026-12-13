@@ -19,7 +19,7 @@ The full Base24 scheme, named and mapped to its `colors.toml` keys. Neutrals run
 Copy this repository's clone URL from the **Code** menu, then run:
 
 ```bash
-omarchy theme install
+omarchy theme install https://github.com/OldJobobo/omarchy-bloom-protocol-theme
 ```
 
 Paste the URL when prompted. Omarchy downloads and activates the theme.
