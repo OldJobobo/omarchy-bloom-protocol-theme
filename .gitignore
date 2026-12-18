@@ -1,0 +1,12 @@
+# Application caches, logs, sockets, and editor scratch files.
+__pycache__/
+*.py[cod]
+*.log
+*.sock
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local development, source manifests and history backups
+/.work/
